@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio William Pascal</title>
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Menggunakan Font dari Google Fonts (Opsional, agar terlihat lebih modern) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- 
+        NAVIGASI (NAVBAR) 
+        Bagian ini untuk menu navigasi di bagian atas halaman.
+    -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">Portofolio<span>.</span></a>
+      
+      <!-- Hamburger Menu Button -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Tentang Saya</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 
+        HERO SECTION 
+        Bagian utama yang pertama kali dilihat pengunjung.
+        Ganti "Nama Anda" dengan nama lengkap siswa.
+    -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Halo, Saya <span class="highlight">Jessica Nofa</span></h1>
+        <h2>Siswa Teknik Komputer & Jaringan</h2>
+        <p>
+          Membangun jaringan yang stabil, aman, dan efisien untuk masa depan.
+        </p>
+        <a href="#about" class="btn">Kenali Saya Lebih Jauh</a>
+      </div>
+      <!-- 
+                GAMBAR PROFIL
+                Simpan foto profil anda dengan nama 'profile.jpg' di dalam folder 'img'.
+                Pastikan ukuran foto proporsional (kotak atau lingkaran).
+            -->
+      <div class="hero-image">
+        <img src="data:image/jpeg;base64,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" alt="Foto Profil"
+          onerror="this.src='https://via.placeholder.com/400x400?text=Foto+Profil'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 
+        ABOUT SECTION 
+        Deskripsi singkat tentang diri siswa.
+    -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-content">
+        <p>
+          Saya adalah siswa SMK jurusan
+          <strong>Teknik Komputer dan Jaringan (TKJ)</strong> yang memiliki
+          ketertarikan besar dalam dunia Networking dan Sistem Administrasi.
+          Saya senang mempelajari bagaimana data berpindah dari satu perangkat
+          ke perangkat lain dan memastikan konektivitas berjalan lancar. Saya
+          memiliki semangat belajar yang tinggi dan siap menghadapi tantangan
+          di dunia industri IT.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 
+        SKILLS SECTION 
+        Daftar kemampuan teknis yang dimiliki.
+        Bisa ditambah atau dikurangi sesuai kemampuan siswa.
+    -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Keahlian Teknis</h2>
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="skill-card">
+          <h3>Jaringan Dasar</h3>
+          <p>
+            Pemahaman TCP/IP, OSI Layer, Subnetting, dan Topologi Jaringan.
+          </p>
+        </div>
+        <!-- Skill 2 -->
+        <div class="skill-card">
+          <h3>MikroTik</h3>
+          <p>
+            Konfigurasi Router, Firewall, Hotspot, dan Manajemen Bandwidth.
+          </p>
+        </div>
+        <!-- Skill 3 -->
+        <div class="skill-card">
+          <h3>Cisco</h3>
+          <p>
+            Routing & Switching dasar, VLAN, dan simulasi menggunakan Cisco
+            Packet Tracer.
+          </p>
+        </div>
+        <!-- Skill 4 -->
+        <div class="skill-card">
+          <h3>Linux Server</h3>
+          <p>
+            Instalasi Debian/Ubuntu, Konfigurasi DNS, DHCP, Web Server, dan
+            FTP.
+          </p>
+        </div>
+        <!-- Skill 5 -->
+        <div class="skill-card">
+          <h3>Hardware</h3>
+          <p>
+            Perakitan Komputer, Instalasi OS, Troubleshooting, dan Crimping
+            Kabel UTP.
+          </p>
+        </div>
+        <!-- Skill 6 -->
+        <div class="skill-card">
+          <h3>Fiber Optik</h3>
+          <p>Dasar-dasar Fiber Optik, Splicing, dan penggunaan OPM/OTDR.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 
+        PROJECTS SECTION 
+        Menampilkan hasil praktik atau proyek yang pernah dikerjakan.
+        Ganti gambar project1.jpg, project2.jpg, dst di folder img.
+    -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Proyek & Praktik</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <img src="img/instalasi-jaringan.jpg" alt="Proyek 1"
+            onerror="this.src='https://via.placeholder.com/600x400?text=Gambar+Proyek+1'" />
+          <div class="project-info">
+            <h3>Instalasi Jaringan Lab Komputer</h3>
+            <p>
+              Melakukan instalasi kabel LAN dan konfigurasi switch untuk 20 PC
+              Client.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <img src="img/hotspot-mikrotik.jpg" alt="Proyek 2"
+            onerror="this.src='https://via.placeholder.com/600x400?text=Gambar+Proyek+2'" />
+          <div class="project-info">
+            <h3>Konfigurasi Hotspot Voucher</h3>
+            <p>
+              Membangun sistem Hotspot dengan MikroTik dan User Manager untuk
+              Wi-Fi sekolah.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="img/deploy-debian.jpg" alt="Proyek 3"
+            onerror="this.src='https://via.placeholder.com/600x400?text=Gambar+Proyek+3'" />
+          <div class="project-info">
+            <h3>Web Server Sekolah</h3>
+            <p>
+              Deploy website sekolah menggunakan Linux Debian, Apache, MySQL,
+              dan PHP.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 
+        CONTACT SECTION 
+        Informasi kontak untuk menghubungi siswa.
+    -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <p>
+        Tertarik untuk bekerja sama atau ingin berdiskusi tentang teknologi?
+        Silakan hubungi saya.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:novitawindawatihs@gmail.com" class="contact-btn">Email</a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" class="contact-btn">LinkedIn</a>
+        <a href="https://github.com/jessicanofa" target="_blank" class="contact-btn">GitHub</a>
+        <a href="https://wa.me/6285719391989" target="_blank" class="contact-btn">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Portofolio Jessica Nofa.</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT untuk Hamburger Menu -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+
+    // Tutup menu saat link di-klik
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        hamburger.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+
+</html>
